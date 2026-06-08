@@ -1,0 +1,3 @@
+display_name: AICTX Context
+short_description: Resolve AICTX project context and propose controlled context changes through the Worker MCP/API.
+default_prompt: Use AICTX context before implementing this task, then propose context updates only when project knowledge should change.

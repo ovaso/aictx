@@ -1,0 +1,25 @@
+{
+  "name": "@aictx/root",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "aictx": "aictx",
+    "dev:worker": "pnpm --filter @aictx/worker dev",
+    "dev:admin": "pnpm --filter @aictx/admin dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm --filter './packages/*' build && pnpm -r typecheck",
+    "lint": "pnpm typecheck",
+    "db:migrate:local": "pnpm --filter @aictx/worker db:migrate:local",
+    "db:migrate:remote": "pnpm --filter @aictx/worker db:migrate:remote"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260605.0",
+    "@types/node": "^25.9.2",
+    "aictx": "workspace:*",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.2"
+  },
+  "packageManager": "pnpm@10.12.1"
+}

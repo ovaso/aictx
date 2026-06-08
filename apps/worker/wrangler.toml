@@ -1,0 +1,23 @@
+name = "aictx-worker"
+main = "src/index.ts"
+compatibility_date = "2026-06-08"
+
+[vars]
+AICTX_ENV = "production"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "funstuff-aictx"
+database_id = "14c1005c-1672-4db5-8cbe-9c6eed1ec870"
+migrations_dir = "db/migrations"
+
+[[kv_namespaces]]
+binding = "CTX_KV"
+id = "2fec00e320bc4da692476efe6932f5eb"
+
+[[r2_buckets]]
+binding = "CTX_BUCKET"
+bucket_name = "funstuff-aictx-oss"
+preview_bucket_name = "funstuff-aictx-oss-preview"
+
+# Future Phase: add a VECTORIZE binding once retrieval/indexing is in scope.
